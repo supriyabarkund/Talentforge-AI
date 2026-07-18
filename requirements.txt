@@ -1,0 +1,25 @@
+langchain
+langgraph
+# langsmith
+langchain-core
+langchain-groq
+# langchain-google-genai
+chromadb
+crewai
+crewai-tools
+litellm #crewai uses litellm internally for groq support
+# autogen-agentchat
+streamlit
+python-dotenv
+pydantic
+# tiktoken
+pytest
+fastapi
+uvicorn
+pypdf
+reportlab
+sentence-transformers
+langchain_text_splitters
+langchain_community
+wikipedia
+ddgs

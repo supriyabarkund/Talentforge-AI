@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+.chroma/
+logs/
+__MACOSX
+src/talentforge/**/__pycache__/**
+src/talentforge/approvals/
+tests/talentforge/services/test_approval_service.py
+src/talentforge/schemas/approval_request.py
+.pytest_cache/
+.chroma_v2/
+data/
